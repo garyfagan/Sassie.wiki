@@ -57,3 +57,10 @@ Sizes: `0, 1, 2, 3, 4`
 `.u-text-{type}`
 
 Types: `center, uppercase, lowercase, primary, secondary, white`
+
+## Visibility
+`.u-{type}-{breakpoint}`
+
+Types: `visible, hidden`
+
+Breakpoints: `xs, sm, md, lg`
