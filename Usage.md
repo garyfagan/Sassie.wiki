@@ -1,15 +1,28 @@
 # Components
 
 ## Alerts
-* `.c-alert-{type}`
+`.c-alert-{type}`
+
+Type options: `success, info, warning, danger`
 
 ## Buttons
-* `.c-button-{type}`
+`.c-button-{type}`
+
+Type options: `primary, default, success, info, warning, danger`
 
 # Utilities
 
+## Backgrounds
+`.u-background-#{type}`
+
+Type options: `primary, success, info, warning, danger`
+
 ## Display
 * `u-display-{breakpoint}-{type}`
+
+Breakpoint options: `xs, sm, md, lg`
+
+Type options: `none, inline, inline-block, block, table, table-cell, table-row, flex, inline-flex`
 
 ## Image
 * `.u-img-responsive`
