@@ -13,7 +13,7 @@ Type options: `primary, default, success, info, warning, danger`
 # Utilities
 
 ## Backgrounds
-`.u-background-#{type}`
+`.u-background-{type}`
 
 Type options: `primary, success, info, warning, danger`
 
