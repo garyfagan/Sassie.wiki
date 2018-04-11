@@ -18,7 +18,7 @@ Types: `primary, default, success, info, warning, danger`
 Types: `primary, success, info, warning, danger`
 
 ## Display
-`u-display-{breakpoint}-{type}`
+`.u-display-{breakpoint}-{type}`
 
 Breakpoints: `xs, sm, md, lg`
 
