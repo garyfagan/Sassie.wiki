@@ -29,24 +29,29 @@ Type options: `none, inline, inline-block, block, table, table-cell, table-row, 
 
 ## Grid
 `.u-row`
+
 `.u-col-{breakpoint}-{size}`
 
+Breakpoint options: `xs, sm, md, lg`
+
+Size options: `1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12`
+
 ## Headings
-`.u-h1`
-`.u-h2`
-`.u-h3`
-`.u-h4`
-`.u-h5`
-`.u-h6`
+`.u-{type}`
+
+Type options: `h1, h2, h3, h4, h5, h6`
 
 ## Spacing
 `.u-{type}-{size}`
+
 `.u-{type}-{breakpoint}-{size}`
 
+Type options: `margin, padding`
+
+Breakpoints options: `xs, sm, md, lg`
+
+Size options: `0, 1, 2, 3, 4`
+
 ## Text
-`.u-text-center`
-`.u-text-uppercase`
-`.u-text-lowercase`
-`.u-text-primary`
-`.u-text-secondary`
-`.u-text-white`
+
+`.u-text-{center, uppercase, lowercase, primary, secondary, white}`
