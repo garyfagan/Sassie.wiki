@@ -37,9 +37,11 @@ Breakpoints: `xs, sm, md, lg`
 Sizes: `1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12`
 
 ## Headings
-`.u-{type}`
+`.u-{type}-{breakpoint}`
 
 Types: `h1, h2, h3, h4, h5, h6`
+
+Breakpoints: `xs, sm, md, lg`
 
 ## Spacing
 `.u-{type}-{size}`
